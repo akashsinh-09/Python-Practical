@@ -19,7 +19,7 @@ Users can create Person, Employee, Manager, and Developer objects and view all t
 - Employee ID and Salary management using getters and setters
 - Input validation for salary and employee ID
 
-## 📚 OOP Concepts Implemented
+## OOP Concepts Implemented
 
 | Concept | Description |
 |---|---|
@@ -44,7 +44,7 @@ Employee-Management-System/
 └── README.md
 ```
 
-## 📸 Application Screenshots
+##  Application Screenshots
 
 ### 1. Create a Person
 
