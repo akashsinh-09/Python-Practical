@@ -1,4 +1,4 @@
-# 📔 File Operator
+#  File Operator
 
 A simple Python-based Personal Journal Manager that allows users to create, view, search, and delete personal journal entries using file handling.
 
@@ -19,6 +19,13 @@ The application also implements exception handling to manage file-related errors
 - **Exception Handling:** Handle errors such as `FileNotFoundError`, `PermissionError`, and invalid inputs.
 - **Menu-Driven Interface:** Simple console-based interface using Python's `match-case`.
 
+📂 Project Structure
+
+File Operator/
+│
+├── file.py
+├── journal.txt
+└── README.md
 
 ##  Screenshots
 
